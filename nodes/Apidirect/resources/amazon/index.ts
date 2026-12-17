@@ -24,7 +24,7 @@ export const amazonDescription: INodeProperties[] = [
 				name: "Best Sellers",
 				value: "bestSellers",
 				action: "Get best sellers",
-				description: "Get Amazon best-seller rankings for any category — Best Sellers, New Releases, Movers & Shakers, Most Wished For, or Gift Ideas ($0.005 per request)",
+				description: "Get Amazon best-seller rankings for any category — Best Sellers, New Releases, Movers & Shakers, Most Wished For, or Gift Ideas ($0.003 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -46,7 +46,7 @@ export const amazonDescription: INodeProperties[] = [
 				name: "Product Details",
 				value: "productDetails",
 				action: "Get product details",
-				description: "Get full details for an Amazon product by ASIN ($0.005 per request)",
+				description: "Get full details for an Amazon product by ASIN ($0.003 per request)",
 				routing: {
 					request: {
 						method: "GET",

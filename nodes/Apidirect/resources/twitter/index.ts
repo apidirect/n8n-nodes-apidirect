@@ -75,7 +75,7 @@ export const twitterDescription: INodeProperties[] = [
 				name: "Trends",
 				value: "trends",
 				action: "Get trends",
-				description: "Get the current trending topics for a specific location on Twitter/X ($0.006 per request)",
+				description: "Get the current trending topics for a specific location on Twitter/X ($0.003 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -163,7 +163,7 @@ export const twitterDescription: INodeProperties[] = [
 				name: "Tweet Retweets",
 				value: "tweetRetweets",
 				action: "Get tweet retweets",
-				description: "Get the users who retweeted a specific tweet ($0.006 per page)",
+				description: "Get the users who retweeted a specific tweet ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -185,7 +185,7 @@ export const twitterDescription: INodeProperties[] = [
 				name: "User Followers",
 				value: "userFollowers",
 				action: "Get user followers",
-				description: "Get the followers of a specific Twitter/X user ($0.006 per page)",
+				description: "Get the followers of a specific Twitter/X user ($0.002 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -207,7 +207,7 @@ export const twitterDescription: INodeProperties[] = [
 				name: "User Following",
 				value: "userFollowing",
 				action: "Get user following",
-				description: "Get the accounts that a specific Twitter/X user is following ($0.006 per page)",
+				description: "Get the accounts that a specific Twitter/X user is following ($0.002 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -251,7 +251,7 @@ export const twitterDescription: INodeProperties[] = [
 				name: "User Replies",
 				value: "userReplies",
 				action: "Get user replies",
-				description: "Get replies posted by a specific Twitter/X user ($0.006 per page)",
+				description: "Get replies posted by a specific Twitter/X user ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -295,7 +295,7 @@ export const twitterDescription: INodeProperties[] = [
 				name: "Verified Followers",
 				value: "userVerifiedFollowers",
 				action: "Get verified followers",
-				description: "Get the verified (blue checkmark) followers of a specific Twitter/X user ($0.006 per page)",
+				description: "Get the verified (blue checkmark) followers of a specific Twitter/X user ($0.002 per page)",
 				routing: {
 					request: {
 						method: "GET",

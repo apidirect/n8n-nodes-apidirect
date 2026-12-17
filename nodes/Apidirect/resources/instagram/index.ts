@@ -32,7 +32,7 @@ export const instagramDescription: INodeProperties[] = [
 				name: "Comment Replies",
 				value: "commentReplies",
 				action: "Get comment replies",
-				description: "Get the replies to a single Instagram comment by post URL or shortcode plus the comment ID from the Post Comments endpoint ($0.006 per page)",
+				description: "Get the replies to a single Instagram comment by post URL or shortcode plus the comment ID from the Post Comments endpoint ($0.004 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -76,7 +76,7 @@ export const instagramDescription: INodeProperties[] = [
 				name: "Highlight Stories",
 				value: "highlightStories",
 				action: "Get highlight stories",
-				description: "Get the stories saved in a single Instagram highlight by highlight ID (from the User Highlights endpoint) or highlight URL ($0.006 per request)",
+				description: "Get the stories saved in a single Instagram highlight by highlight ID (from the User Highlights endpoint) or highlight URL ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -142,7 +142,7 @@ export const instagramDescription: INodeProperties[] = [
 				name: "Post Likes",
 				value: "postLikes",
 				action: "Get post likes",
-				description: "Get the users who liked an Instagram post or reel by URL or shortcode ($0.006 per request)",
+				description: "Get the users who liked an Instagram post or reel by URL or shortcode ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -208,7 +208,7 @@ export const instagramDescription: INodeProperties[] = [
 				name: "User Followers",
 				value: "userFollowers",
 				action: "Get user followers",
-				description: "Get a user's followers by username or profile URL ($0.006 per page)",
+				description: "Get a user's followers by username or profile URL ($0.004 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -230,7 +230,7 @@ export const instagramDescription: INodeProperties[] = [
 				name: "User Following",
 				value: "userFollowing",
 				action: "Get user following",
-				description: "Get the accounts a user follows by username or profile URL ($0.006 per page)",
+				description: "Get the accounts a user follows by username or profile URL ($0.004 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -252,7 +252,7 @@ export const instagramDescription: INodeProperties[] = [
 				name: "User Highlights",
 				value: "userHighlights",
 				action: "Get user highlights",
-				description: "Get a user's story highlights by username or profile URL ($0.006 per request)",
+				description: "Get a user's story highlights by username or profile URL ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -318,7 +318,7 @@ export const instagramDescription: INodeProperties[] = [
 				name: "User Stories",
 				value: "userStories",
 				action: "Get user stories",
-				description: "Get a user's currently active stories by username or profile URL ($0.006 per request)",
+				description: "Get a user's currently active stories by username or profile URL ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",

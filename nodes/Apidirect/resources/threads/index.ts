@@ -22,7 +22,7 @@ export const threadsDescription: INodeProperties[] = [
 				name: "Search Posts",
 				value: "posts",
 				action: "Search posts",
-				description: "Search Threads posts by keyword ($0.006 per page)",
+				description: "Search Threads posts by keyword ($0.005 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -44,7 +44,7 @@ export const threadsDescription: INodeProperties[] = [
 				name: "Search Users",
 				value: "users",
 				action: "Search users",
-				description: "Search Threads users by keyword ($0.006 per request)",
+				description: "Search Threads users by keyword ($0.005 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -66,7 +66,7 @@ export const threadsDescription: INodeProperties[] = [
 				name: "User Posts",
 				value: "userPosts",
 				action: "Get user posts",
-				description: "Get a user's recent posts (their feed) on Threads by username ($0.006 per page)",
+				description: "Get a user's recent posts (their feed) on Threads by username ($0.005 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -88,7 +88,7 @@ export const threadsDescription: INodeProperties[] = [
 				name: "User Profile",
 				value: "user",
 				action: "Get user profile",
-				description: "Get the full profile for a single Threads user by username ($0.006 per request)",
+				description: "Get the full profile for a single Threads user by username ($0.005 per request)",
 				routing: {
 					request: {
 						method: "GET",

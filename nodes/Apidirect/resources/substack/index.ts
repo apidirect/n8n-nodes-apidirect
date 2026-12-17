@@ -35,7 +35,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Category Feed",
 				value: "categoryFeed",
 				action: "Get category feed",
-				description: "Get a Substack category's feed: the posts and notes Substack shows for the topic, top, newest or posts only ($0.003 per page)",
+				description: "Get a Substack category's feed: the posts and notes Substack shows for the topic, top, newest or posts only ($0.001 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -79,7 +79,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Note Details",
 				value: "note",
 				action: "Get note details",
-				description: "Get a Substack Note by URL or ID, with its replies ($0.003 per request)",
+				description: "Get a Substack Note by URL or ID, with its replies ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -101,7 +101,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Post Comments",
 				value: "postComments",
 				action: "Get post comments",
-				description: "Get the full comment thread of a Substack post, nested ($0.003 per request)",
+				description: "Get the full comment thread of a Substack post, nested ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -123,7 +123,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Post Details",
 				value: "post",
 				action: "Get post details",
-				description: "Get a Substack post by URL, ID, or publication and slug ($0.003 per request)",
+				description: "Get a Substack post by URL, ID, or publication and slug ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -145,7 +145,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Post Likes",
 				value: "postLikes",
 				action: "Get post likes",
-				description: "Get the people who liked a Substack post ($0.003 per request)",
+				description: "Get the people who liked a Substack post ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -167,7 +167,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Publication Details",
 				value: "publication",
 				action: "Get publication details",
-				description: "Get a Substack publication by subdomain, custom domain, URL or ID ($0.003 per request)",
+				description: "Get a Substack publication by subdomain, custom domain, URL or ID ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -189,7 +189,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Publication Posts",
 				value: "publicationPosts",
 				action: "Get publication posts",
-				description: "Get a publication's posts, newest first, top or most discussed, or search them by keyword ($0.003 per page)",
+				description: "Get a publication's posts, newest first, top or most discussed, or search them by keyword ($0.001 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -211,7 +211,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Publication Recommendations",
 				value: "publicationRecommendations",
 				action: "Get publication recommendations",
-				description: "Get the publications a Substack publication recommends to its readers, and the publications that recommend it ($0.003 per request)",
+				description: "Get the publications a Substack publication recommends to its readers, and the publications that recommend it ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -321,7 +321,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "Trending Posts",
 				value: "trending",
 				action: "Get trending posts",
-				description: "Get the posts currently trending across all of Substack, as featured on its explore page ($0.003 per request)",
+				description: "Get the posts currently trending across all of Substack, as featured on its explore page ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -343,7 +343,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "User Activity",
 				value: "userActivity",
 				action: "Get user activity",
-				description: "Get an author's public activity feed: their Notes and the posts they publish or restack, newest first, or only their notes, posts, replies, restacks or likes ($0.003 per page)",
+				description: "Get an author's public activity feed: their Notes and the posts they publish or restack, newest first, or only their notes, posts, replies, restacks or likes ($0.001 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -365,7 +365,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "User Posts",
 				value: "userPosts",
 				action: "Get user posts",
-				description: "Get an author's posts across all their publications, newest first ($0.003 per page)",
+				description: "Get an author's posts across all their publications, newest first ($0.001 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -387,7 +387,7 @@ export const substackDescription: INodeProperties[] = [
 				name: "User Profile",
 				value: "user",
 				action: "Get user profile",
-				description: "Get a Substack author's full profile by handle, user ID or profile URL ($0.003 per request)",
+				description: "Get a Substack author's full profile by handle, user ID or profile URL ($0.001 per request)",
 				routing: {
 					request: {
 						method: "GET",

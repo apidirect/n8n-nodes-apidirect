@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.9.5] - 2026-12-17
+
+### Changed
+
+- Operation descriptions show the new, lower prices on 63 operations across Amazon, Instagram, Reddit, Substack, Threads, TikTok, Trustpilot, Truth Social, Twitter and YouTube.
+- Facebook Post Comments: the Post ID description says a reel or video takes its post_id or video_id.
+
 ## [0.9.4] - 2026-11-10
 
 ### Fixed

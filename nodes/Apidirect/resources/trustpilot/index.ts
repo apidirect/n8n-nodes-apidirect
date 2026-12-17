@@ -25,7 +25,7 @@ export const trustpilotDescription: INodeProperties[] = [
 				name: "Category Companies",
 				value: "categoryCompanies",
 				action: "Get category companies",
-				description: "List the companies in a Trustpilot category, ranked, 20 per page, along with the category's size and subcategories ($0.005 per request)",
+				description: "List the companies in a Trustpilot category, ranked, 20 per page, along with the category's size and subcategories ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -47,7 +47,7 @@ export const trustpilotDescription: INodeProperties[] = [
 				name: "Category Details",
 				value: "category",
 				action: "Get category details",
-				description: "Get a Trustpilot category's display name, business count, parent, and subcategories ($0.005 per request)",
+				description: "Get a Trustpilot category's display name, business count, parent, and subcategories ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -69,7 +69,7 @@ export const trustpilotDescription: INodeProperties[] = [
 				name: "Category Newest",
 				value: "categoryNewest",
 				action: "Get category newest",
-				description: "Get the newest companies added to a Trustpilot category — the short list shown on the category page, plus the category's size and subcategories ($0.005 per request)",
+				description: "Get the newest companies added to a Trustpilot category — the short list shown on the category page, plus the category's size and subcategories ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -91,7 +91,7 @@ export const trustpilotDescription: INodeProperties[] = [
 				name: "Category Search",
 				value: "categories",
 				action: "Get category search",
-				description: "Search Trustpilot categories by keyword to find category IDs at any level of the taxonomy ($0.005 per request)",
+				description: "Search Trustpilot categories by keyword to find category IDs at any level of the taxonomy ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -113,7 +113,7 @@ export const trustpilotDescription: INodeProperties[] = [
 				name: "Company Reviews",
 				value: "companyReviews",
 				action: "Get company reviews",
-				description: "Get a company's Trustpilot reviews and full profile by website domain ($0.005 per page)",
+				description: "Get a company's Trustpilot reviews and full profile by website domain ($0.004 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -135,7 +135,7 @@ export const trustpilotDescription: INodeProperties[] = [
 				name: "Company Search",
 				value: "companies",
 				action: "Get company search",
-				description: "Search Trustpilot companies by name or keyword ($0.005 per request)",
+				description: "Search Trustpilot companies by name or keyword ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -157,7 +157,7 @@ export const trustpilotDescription: INodeProperties[] = [
 				name: "User Profile",
 				value: "user",
 				action: "Get user profile",
-				description: "Get a Trustpilot reviewer's public profile and the reviews they have written across all companies, 20 per page ($0.005 per request)",
+				description: "Get a Trustpilot reviewer's public profile and the reviews they have written across all companies, 20 per page ($0.004 per request)",
 				routing: {
 					request: {
 						method: "GET",

@@ -19,7 +19,7 @@ export const truthsocialDescription: INodeProperties[] = [
 				name: "User Posts",
 				value: "userPosts",
 				action: "Get user posts",
-				description: "Get a user's recent posts (their feed) by username ($0.006 per page)",
+				description: "Get a user's recent posts (their feed) by username ($0.004 per page)",
 				routing: {
 					request: {
 						method: "GET",

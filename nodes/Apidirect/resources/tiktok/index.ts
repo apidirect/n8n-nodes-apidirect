@@ -36,7 +36,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Comment Replies",
 				value: "commentReplies",
 				action: "Get comment replies",
-				description: "Get the replies to one comment (its thread) by video URL or numeric video ID plus the comment ID ($0.006 per page)",
+				description: "Get the replies to one comment (its thread) by video URL or numeric video ID plus the comment ID ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -58,7 +58,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Hashtag Details",
 				value: "hashtag",
 				action: "Get hashtag details",
-				description: "Get a hashtag's details by name, numeric hashtag ID, or hashtag URL ($0.006 per request)",
+				description: "Get a hashtag's details by name, numeric hashtag ID, or hashtag URL ($0.003 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -80,7 +80,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Hashtag Videos",
 				value: "hashtagVideos",
 				action: "Get hashtag videos",
-				description: "Get the videos under a hashtag by name, numeric hashtag ID, or hashtag URL ($0.006 per page)",
+				description: "Get the videos under a hashtag by name, numeric hashtag ID, or hashtag URL ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -102,7 +102,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Music Details",
 				value: "music",
 				action: "Get music details",
-				description: "Get a sound's details by music URL or numeric music ID ($0.006 per request)",
+				description: "Get a sound's details by music URL or numeric music ID ($0.003 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -124,7 +124,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Music Videos",
 				value: "musicVideos",
 				action: "Get music videos",
-				description: "Get the videos using a sound by music URL or numeric music ID ($0.006 per page)",
+				description: "Get the videos using a sound by music URL or numeric music ID ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -146,7 +146,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Playlist Details",
 				value: "playlist",
 				action: "Get playlist details",
-				description: "Get a playlist's details by playlist URL or numeric playlist ID ($0.006 per request)",
+				description: "Get a playlist's details by playlist URL or numeric playlist ID ($0.003 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -168,7 +168,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Playlist Videos",
 				value: "playlistVideos",
 				action: "Get playlist videos",
-				description: "Get a playlist's videos in playlist order by playlist URL or numeric playlist ID ($0.006 per page)",
+				description: "Get a playlist's videos in playlist order by playlist URL or numeric playlist ID ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -190,7 +190,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "Search Hashtags",
 				value: "hashtags",
 				action: "Search hashtags",
-				description: "Search TikTok hashtags by keyword ($0.006 per page)",
+				description: "Search TikTok hashtags by keyword ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -256,7 +256,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "User Followers",
 				value: "userFollowers",
 				action: "Get user followers",
-				description: "Get a user's followers, newest first, by username, numeric user ID, or profile URL ($0.006 per page)",
+				description: "Get a user's followers, newest first, by username, numeric user ID, or profile URL ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -278,7 +278,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "User Following",
 				value: "userFollowing",
 				action: "Get user following",
-				description: "Get the accounts a user follows, by username, numeric user ID, or profile URL ($0.006 per page)",
+				description: "Get the accounts a user follows, by username, numeric user ID, or profile URL ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -300,7 +300,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "User Likes",
 				value: "userLikes",
 				action: "Get user likes",
-				description: "Get the videos a user has liked, by username, numeric user ID, or profile URL ($0.006 per page)",
+				description: "Get the videos a user has liked, by username, numeric user ID, or profile URL ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -322,7 +322,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "User Profile",
 				value: "user",
 				action: "Get user profile",
-				description: "Get the full profile for a single TikTok user by username, user ID, or profile URL ($0.006 per request)",
+				description: "Get the full profile for a single TikTok user by username, user ID, or profile URL ($0.003 per request)",
 				routing: {
 					request: {
 						method: "GET",
@@ -344,7 +344,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "User Stories",
 				value: "userStories",
 				action: "Get user stories",
-				description: "Get a user's currently live stories (the 24-hour posts shown on their profile) by username, numeric user ID, or profile URL ($0.006 per page)",
+				description: "Get a user's currently live stories (the 24-hour posts shown on their profile) by username, numeric user ID, or profile URL ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",
@@ -366,7 +366,7 @@ export const tiktokDescription: INodeProperties[] = [
 				name: "User Videos",
 				value: "userVideos",
 				action: "Get user videos",
-				description: "Get a user's videos, newest first, by username, numeric user ID, or profile URL ($0.006 per page)",
+				description: "Get a user's videos, newest first, by username, numeric user ID, or profile URL ($0.003 per page)",
 				routing: {
 					request: {
 						method: "GET",

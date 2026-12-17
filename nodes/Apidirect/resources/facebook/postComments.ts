@@ -8,7 +8,7 @@ export const facebookPostCommentsFields: INodeProperties[] = [
 		name: "postId",
 		type: "string",
 		default: "",
-		description: "Facebook post ID (pfbid or numeric, from facebook_page_posts, facebook_group_posts, or search_facebook_posts)",
+		description: "Facebook post ID (pfbid or numeric, from facebook_page_posts, facebook_group_posts, or search_facebook_posts). For a reel or video, its post_id or video_id.",
 		routing: {
 			send: {
 				type: "query",
