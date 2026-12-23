@@ -1,6 +1,11 @@
 // This file is auto-generated from the API Direct endpoint catalog.
 // Do not edit by hand.
 import type { INodeProperties } from 'n8n-workflow';
+import { facebookAdFields } from './ad';
+import { facebookAdsFields } from './ads';
+import { facebookAdVariationsFields } from './adVariations';
+import { facebookAdvertisersFields } from './advertisers';
+import { facebookAdvertiserTargetingFields } from './advertiserTargeting';
 import { facebookGroupDetailsFields } from './groupDetails';
 import { facebookGroupPostsFields } from './groupPosts';
 import { facebookGroupSearchFields } from './groupSearch';
@@ -29,6 +34,106 @@ export const facebookDescription: INodeProperties[] = [
 			},
 		},
 		options: [
+			{
+				name: "Ad Details",
+				value: "ad",
+				action: "Get ad details",
+				description: "Get one ad from the Meta Ad Library by its Ad Library URL or ID ($0.007 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/ad",
+					},
+				},
+			},
+			{
+				name: "Ad Library Search",
+				value: "ads",
+				action: "Get ad library search",
+				description: "Search the Meta Ad Library for ads by keyword or advertiser, filtered by country, ad category, status, media type, platform, language and date ($0.007 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/ads",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "ads",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
+				name: "Ad Variations",
+				value: "adVariations",
+				action: "Get ad variations",
+				description: "Get every version of a Meta Ad Library ad that shares the same creative and text, by its collation_id ($0.004 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/ad/variations",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "ads",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
+				name: "Advertiser Search",
+				value: "advertisers",
+				action: "Get advertiser search",
+				description: "Search Meta Ad Library advertisers by name ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/advertisers",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "advertisers",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
+				name: "Advertiser Targeting",
+				value: "advertiserTargeting",
+				action: "Get advertiser targeting",
+				description: "Get how a page targets its political and issue ads over the last 7, 30 or 90 days ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/advertiser/targeting",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "by_location",
+								},
+							},
+						],
+					},
+				},
+			},
 			{
 				name: "Group Details",
 				value: "groupDetails",
@@ -360,8 +465,13 @@ export const facebookDescription: INodeProperties[] = [
 				},
 			},
 		],
-		default: "groupDetails",
+		default: "ad",
 	},
+	...facebookAdFields,
+	...facebookAdsFields,
+	...facebookAdVariationsFields,
+	...facebookAdvertisersFields,
+	...facebookAdvertiserTargetingFields,
 	...facebookGroupDetailsFields,
 	...facebookGroupPostsFields,
 	...facebookGroupSearchFields,

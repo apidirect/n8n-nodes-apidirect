@@ -15,7 +15,7 @@
   <a href="LICENSE.md"><img src="https://img.shields.io/npm/l/n8n-nodes-apidirect" alt="License: MIT"></a>
 </p>
 
-Built and maintained by the API Direct team. API Direct is a pay-as-you-go API for real-time data from Twitter/X, Facebook, Instagram, TikTok, YouTube, Reddit, Threads, Truth Social, Bluesky, Substack, Amazon, Trustpilot, and Google, all through one key and one consistent interface. There are no subscriptions: you only pay for the requests you make.
+Built and maintained by the API Direct team. API Direct is a pay-as-you-go API for real-time data from 28 platforms, including Twitter/X, Facebook, Instagram, TikTok, YouTube, Reddit, Pinterest, Telegram, Twitch, Amazon, Trustpilot, G2, Yelp, Glassdoor, Indeed, Crunchbase, Google Play, the App Store, and Google, all through one key and one consistent interface. There are no subscriptions: you only pay for the requests you make.
 
 **Contents:** [Installation](#installation) · [Credentials](#credentials) · [Operations](#operations) · [Usage](#usage) · [Compatibility](#compatibility) · [Support](#support) · [Changelog](#changelog)
 
@@ -37,12 +37,12 @@ n8n tests the key automatically against the cheapest endpoint (`/v1/time`, $0.00
 
 ## Operations
 
-One node, thirteen resources, 134 operations:
+One node, 28 resources, 320 operations:
 
 | Resource | Operations |
 |---|---|
 | **Twitter/X** | Search Posts, Search Users, User Profile, User Tweets, User Followers, User Following, Verified Followers, User Replies, Tweet Details, Tweet Retweets, Tweet Quotes, Tweet Comments, Trends |
-| **Facebook** | Page Details, Page Posts, Page Photos, Page Videos, Page Reels, Page Reviews, Group Details, Group Posts, Group Posts Search, Post Comments, Search Posts, Search Pages, Search Videos, Search Events, Search Locations |
+| **Facebook** | Page Details, Page Posts, Page Photos, Page Videos, Page Reels, Page Reviews, Group Details, Group Posts, Group Posts Search, Post Comments, Search Posts, Search Pages, Search Videos, Search Events, Search Locations, Ad Library Search, Ad Details, Ad Variations, Advertiser Search, Advertiser Targeting |
 | **Instagram** | Search Posts, Search Users, User Profile, User Posts, Post Details, User Followers, User Following, User Stories, User Highlights, Highlight Stories, Post Comments, Comment Replies, Post Likes, Hashtag Posts |
 | **TikTok** | Search Videos, Search Users, User Profile, Video Details, User Videos, User Likes, User Stories, User Followers, User Following, Video Comments, Comment Replies, Search Hashtags, Hashtag Details, Hashtag Videos, Music Details, Music Videos, Playlist Details, Playlist Videos |
 | **YouTube** | Search Videos, Search Channels, Channel Details, Video Details, Video Comments |
@@ -54,6 +54,21 @@ One node, thirteen resources, 134 operations:
 | **Amazon** | Product Search, Product Details, Seller Profile, Seller Reviews, Seller Products, Best Sellers |
 | **Trustpilot** | Company Reviews, Company Search, Category Companies, Category Newest, Category Details, Category Search, User Profile |
 | **Google** | Web Search, AI Mode, News Articles, Forum Posts, Places Search, Place Details, Place Reviews, Place Photos |
+| **G2** | Product Search, Product Details, Product Reviews, Review Details, Product Pricing, Product Features, Product Alternatives, Product Integrations, Category Products, Categories, Seller Search, Seller Details, Product Autocomplete |
+| **Pinterest** | Pin Search, User Search, Board Search, Search Suggestions, Pin Details, Pin Comments, User Profile, User Boards, User Pins, Board Details, Board Pins |
+| **Snapchat** | User Profile, User Stories, User Highlights, User Lenses, Trending Spotlight, Spotlight Details, Lens Directory, Lens Details |
+| **Telegram** | Channel Details, Channel Posts, Channel Search, Post Details, Post Comments |
+| **Quora** | Question Details, Question Answers, Question Followers, Question Comments, Answer Details, Answer Upvoters, Answer Comments, Comment Replies, Post Details, Post Comments, User Profile, User Answers, User Questions, User Posts, User Followers, User Following, User Spaces, User Topics, Topic Details, Topic Answers, Space Details, Space Posts, Space People |
+| **Twitch** | Channel Search, Game Search, Top Games, Top Streams, Channel Details, Channel Stream, Channel Videos, Channel Clips, Channel Schedule, Game Details, Game Clips, Game Videos, Team Details |
+| **Yelp** | Business Search, Area Search, Business Details, Business Reviews, Business Photos, Business Menu, Popular Dishes, Review Highlights, Find Business, Business ID Lookup |
+| **Glassdoor** | Company Search, Company Details, Company Reviews, Company Jobs, Company Interviews, Company Salaries |
+| **Indeed** | Job Search, Job Details, Company Search, Company Details, Company Reviews, Company Salaries, Salary Estimate |
+| **Crunchbase** | Company Search, Investor Search, People Search, Funding Round Search, Acquisition Search, IPO Search, Event Search, Hub Search, School Search, News, Autocomplete, Company Lookup, Company Details, Company Lists, Person Details, Person Lists, Funding Round Details, Funding Round Investors, Acquisition Details, IPO Details, Fund Details, Event Details, Event Lists, Hub Details |
+| **Google Play** | App Search, Search Suggestions, App Details, Bulk App Details, App Reviews, Similar Apps, App Data Safety, App Permissions, Developer Apps, Top Charts, Categories, Sitemap |
+| **App Store** | App Search, App Details, Bulk App Details, App Reviews, Developer Apps, Top Charts, Categories, New Apps, Sitemap |
+| **Capterra** | Product Search, Product Autocomplete, Product Details, Product Reviews, Product Pricing, Product Alternatives, Product Comparison, Category Products, Categories, Sitemap |
+| **Product Hunt** | Posts, Post Details, Product Search, Product Reviews, User Search, User Profile, Topics, Topic Posts, Categories, Category Products, Collections, Collection Details, Discussions, Discussion Details |
+| **Medium** | Article Search, User Search, Publication Search, Tag Search, User Profile, User Articles, User Top Articles, User Followers, User Following, Article Details, Article Content, Article Responses, Publication Details, Publication Articles, Tag Articles, List Details |
 
 Most list operations also support an optional AI sentiment analysis field (`Get Sentiment`) that adds emotion, polarity, and intensity scores to each result.
 

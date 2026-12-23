@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-23
+
+### Added
+
+- 15 new resources with 181 operations: G2 (13), Pinterest (11), Snapchat (8), Telegram (5), Quora (23), Twitch (13), Yelp (10), Glassdoor (6), Indeed (7), Crunchbase (24), Google Play (12), App Store (9), Capterra (10), Product Hunt (14) and Medium (16).
+- Facebook resource gains 5 ad operations: Ad Library Search, Ad Details, Ad Variations, Advertiser Search and Advertiser Targeting.
+
 ## [0.9.5] - 2026-12-17
 
 ### Changed

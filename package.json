@@ -1,7 +1,7 @@
 {
   "name": "n8n-nodes-apidirect",
-  "version": "0.9.5",
-  "description": "n8n community node for API Direct - search and monitor social media, news, and the web (Twitter/X, Facebook, Instagram, TikTok, YouTube, Reddit, Threads, Truth Social, Google)",
+  "version": "0.10.0",
+  "description": "n8n community node for API Direct - search and monitor social media, news, and the web (Twitter/X, Facebook, Instagram, TikTok, YouTube, Reddit, Pinterest, Telegram, G2, Glassdoor, Crunchbase, Google and more)",
   "license": "MIT",
   "homepage": "https://apidirect.io",
   "keywords": [
