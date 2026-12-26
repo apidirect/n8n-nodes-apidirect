@@ -63,6 +63,33 @@ export const threadsPostsFields: INodeProperties[] = [
 					},
 				},
 			},
+			{
+				displayName: "Sort By",
+				name: "sortBy",
+				type: "options",
+				options: [
+					{
+						name: "Default",
+						value: "",
+					},
+					{
+						name: "Most Recent",
+						value: "most_recent",
+					},
+					{
+						name: "Relevance",
+						value: "relevance",
+					},
+				],
+				default: "",
+				description: "Sort order: \"most_recent\" or \"relevance\" (default: relevance)",
+				routing: {
+					send: {
+						type: "query",
+						property: "sort_by",
+					},
+				},
+			},
 		],
 	},
 ];
