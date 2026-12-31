@@ -8,7 +8,7 @@ export const g2ReviewFields: INodeProperties[] = [
 		name: "url",
 		type: "string",
 		default: "",
-		description: "Link to a G2 review (e.g. https://www.g2.com/products/slack/reviews/slack-review-13951763)",
+		description: "Link to a G2 review (e.g. https://www.g2.com/products/slack/reviews/slack-review-26776)",
 		routing: {
 			send: {
 				type: "query",

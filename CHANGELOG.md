@@ -5,6 +5,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-31
+
+### Added
+
+- 27 new resources with 189 operations: Airbnb (6), AliExpress (8), Ashby (2), Bing (5), Booking.com (5), ChatGPT (1), Copilot (1), Douyin (11), eBay (8), Etsy (8), Gemini (1), Google Ads Transparency (6), Google Trends (7), Greenhouse (2), Lever (2), Naukri (7), Shopify (10), Similarweb (20), TikTok Shop (14), Tripadvisor (7), Upwork (3), Walmart (3), Websites (18), Workable (3), Workday (8), Xiaohongshu (9) and Zillow (14).
+- Facebook gains 3 Marketplace operations: Marketplace Search, Marketplace Category Listings and Marketplace Listing Details.
+- Google gains 5 operations: Image Search, Short Video Search, Shopping Search, Autocomplete and AI Overview.
+- TikTok gains 2 ad operations: Top Ads Search and Ad Details.
+- YouTube gains 5 operations: Channel Videos, Channel Shorts, Playlist Videos, Related Videos and Video Transcript.
+
+### Changed
+
+- The operations added in this release return one item per row only when the answer is that list and nothing else. Where the answer carries more (a second list, totals, details of the thing asked about), it comes back whole as one item, so nothing is dropped. Earlier operations return what they did before.
+- G2 Review Details: a current example link in the URL description.
+
 ## [0.10.1] - 2026-12-26
 
 ### Added

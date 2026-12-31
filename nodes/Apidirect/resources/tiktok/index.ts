@@ -1,6 +1,7 @@
 // This file is auto-generated from the API Direct endpoint catalog.
 // Do not edit by hand.
 import type { INodeProperties } from 'n8n-workflow';
+import { tiktokAdFields } from './ad';
 import { tiktokCommentRepliesFields } from './commentReplies';
 import { tiktokHashtagFields } from './hashtag';
 import { tiktokHashtagVideosFields } from './hashtagVideos';
@@ -11,6 +12,7 @@ import { tiktokPlaylistVideosFields } from './playlistVideos';
 import { tiktokHashtagsFields } from './hashtags';
 import { tiktokUsersFields } from './users';
 import { tiktokVideosFields } from './videos';
+import { tiktokAdsFields } from './ads';
 import { tiktokUserFollowersFields } from './userFollowers';
 import { tiktokUserFollowingFields } from './userFollowing';
 import { tiktokUserLikesFields } from './userLikes';
@@ -32,6 +34,28 @@ export const tiktokDescription: INodeProperties[] = [
 			},
 		},
 		options: [
+			{
+				name: "Ad Details",
+				value: "ad",
+				action: "Get ad details",
+				description: "Get one of TikTok's top ads by Creative Center URL or ad ID ($0.005 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/tiktok/ad",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "ad",
+								},
+							},
+						],
+					},
+				},
+			},
 			{
 				name: "Comment Replies",
 				value: "commentReplies",
@@ -253,6 +277,28 @@ export const tiktokDescription: INodeProperties[] = [
 				},
 			},
 			{
+				name: "Top Ads Search",
+				value: "ads",
+				action: "Get top ads search",
+				description: "Search the top ads in the TikTok Creative Center by keyword and time period ($0.005 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/tiktok/ads",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "ads",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
 				name: "User Followers",
 				value: "userFollowers",
 				action: "Get user followers",
@@ -431,6 +477,7 @@ export const tiktokDescription: INodeProperties[] = [
 		],
 		default: "commentReplies",
 	},
+	...tiktokAdFields,
 	...tiktokCommentRepliesFields,
 	...tiktokHashtagFields,
 	...tiktokHashtagVideosFields,
@@ -441,6 +488,7 @@ export const tiktokDescription: INodeProperties[] = [
 	...tiktokHashtagsFields,
 	...tiktokUsersFields,
 	...tiktokVideosFields,
+	...tiktokAdsFields,
 	...tiktokUserFollowersFields,
 	...tiktokUserFollowingFields,
 	...tiktokUserLikesFields,

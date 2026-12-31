@@ -2,10 +2,15 @@
 // Do not edit by hand.
 import type { INodeProperties } from 'n8n-workflow';
 import { youtubeChannelDetailsFields } from './channelDetails';
+import { youtubeChannelShortsFields } from './channelShorts';
+import { youtubeChannelVideosFields } from './channelVideos';
+import { youtubePlaylistVideosFields } from './playlistVideos';
+import { youtubeVideoRelatedFields } from './videoRelated';
 import { youtubeChannelsFields } from './channels';
 import { youtubeVideosFields } from './videos';
 import { youtubeCommentsFields } from './comments';
 import { youtubeVideoDetailsFields } from './videoDetails';
+import { youtubeVideoTranscriptFields } from './videoTranscript';
 
 export const youtubeDescription: INodeProperties[] = [
 	{
@@ -38,6 +43,54 @@ export const youtubeDescription: INodeProperties[] = [
 								},
 							},
 						],
+					},
+				},
+			},
+			{
+				name: "Channel Shorts",
+				value: "channelShorts",
+				action: "Get channel shorts",
+				description: "Get a YouTube channel's Shorts by channel URL, channel ID or @handle ($0.004 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/youtube/channel/shorts",
+					},
+				},
+			},
+			{
+				name: "Channel Videos",
+				value: "channelVideos",
+				action: "Get channel videos",
+				description: "Get a YouTube channel's videos, newest first, by channel URL, channel ID or @handle ($0.005 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/youtube/channel/videos",
+					},
+				},
+			},
+			{
+				name: "Playlist Videos",
+				value: "playlistVideos",
+				action: "Get playlist videos",
+				description: "Get the videos in a YouTube playlist, in playlist order, by playlist URL or playlist ID ($0.004 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/youtube/playlist/videos",
+					},
+				},
+			},
+			{
+				name: "Related Videos",
+				value: "videoRelated",
+				action: "Get related videos",
+				description: "Get the videos related to a YouTube video by video URL or video ID ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/youtube/video/related",
 					},
 				},
 			},
@@ -129,12 +182,29 @@ export const youtubeDescription: INodeProperties[] = [
 					},
 				},
 			},
+			{
+				name: "Video Transcript",
+				value: "videoTranscript",
+				action: "Get video transcript",
+				description: "Get a YouTube video's transcript by video URL or video ID, with an optional language ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/youtube/video/transcript",
+					},
+				},
+			},
 		],
 		default: "channelDetails",
 	},
 	...youtubeChannelDetailsFields,
+	...youtubeChannelShortsFields,
+	...youtubeChannelVideosFields,
+	...youtubePlaylistVideosFields,
+	...youtubeVideoRelatedFields,
 	...youtubeChannelsFields,
 	...youtubeVideosFields,
 	...youtubeCommentsFields,
 	...youtubeVideoDetailsFields,
+	...youtubeVideoTranscriptFields,
 ];

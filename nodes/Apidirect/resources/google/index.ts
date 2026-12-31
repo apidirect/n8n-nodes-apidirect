@@ -2,12 +2,17 @@
 // Do not edit by hand.
 import type { INodeProperties } from 'n8n-workflow';
 import { googleAiModeFields } from './aiMode';
+import { googleWebAiOverviewFields } from './webAiOverview';
+import { googleWebAutocompleteFields } from './webAutocomplete';
 import { googleForumPostsFields } from './forumPosts';
+import { googleWebImagesFields } from './webImages';
 import { googleNewsArticlesFields } from './newsArticles';
 import { googlePlacesDetailsFields } from './placesDetails';
 import { googlePlacesPhotosFields } from './placesPhotos';
 import { googlePlacesReviewsFields } from './placesReviews';
 import { googlePlacesSearchFields } from './placesSearch';
+import { googleWebShoppingFields } from './webShopping';
+import { googleWebShortsFields } from './webShorts';
 import { googleWebSearchFields } from './webSearch';
 
 export const googleDescription: INodeProperties[] = [
@@ -35,6 +40,40 @@ export const googleDescription: INodeProperties[] = [
 				},
 			},
 			{
+				name: "AI Overview",
+				value: "webAiOverview",
+				action: "Get ai overview",
+				description: "Get the AI Overview Google shows for a search ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/web/ai-overview",
+					},
+				},
+			},
+			{
+				name: "Autocomplete",
+				value: "webAutocomplete",
+				action: "Get autocomplete",
+				description: "Get the searches Google suggests for a word or the start of a phrase ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/web/autocomplete",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "suggestions",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
 				name: "Forum Posts",
 				value: "forumPosts",
 				action: "Search forum posts",
@@ -50,6 +89,28 @@ export const googleDescription: INodeProperties[] = [
 								type: "rootProperty",
 								properties: {
 									property: "posts",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
+				name: "Image Search",
+				value: "webImages",
+				action: "Get image search",
+				description: "Search Google Images by keyword ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/web/images",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "images",
 								},
 							},
 						],
@@ -167,6 +228,50 @@ export const googleDescription: INodeProperties[] = [
 				},
 			},
 			{
+				name: "Shopping Search",
+				value: "webShopping",
+				action: "Get shopping search",
+				description: "Search products on Google Shopping by keyword ($0.004 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/web/shopping",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
+				name: "Short Video Search",
+				value: "webShorts",
+				action: "Get short video search",
+				description: "Search short videos on Google by keyword, across platforms such as YouTube, TikTok, Instagram and Facebook ($0.004 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/web/shorts",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "videos",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
 				name: "Web Search",
 				value: "webSearch",
 				action: "Search the web",
@@ -182,11 +287,16 @@ export const googleDescription: INodeProperties[] = [
 		default: "aiMode",
 	},
 	...googleAiModeFields,
+	...googleWebAiOverviewFields,
+	...googleWebAutocompleteFields,
 	...googleForumPostsFields,
+	...googleWebImagesFields,
 	...googleNewsArticlesFields,
 	...googlePlacesDetailsFields,
 	...googlePlacesPhotosFields,
 	...googlePlacesReviewsFields,
 	...googlePlacesSearchFields,
+	...googleWebShoppingFields,
+	...googleWebShortsFields,
 	...googleWebSearchFields,
 ];

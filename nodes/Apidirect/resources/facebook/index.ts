@@ -9,6 +9,9 @@ import { facebookAdvertiserTargetingFields } from './advertiserTargeting';
 import { facebookGroupDetailsFields } from './groupDetails';
 import { facebookGroupPostsFields } from './groupPosts';
 import { facebookGroupSearchFields } from './groupSearch';
+import { facebookMarketplaceCategoryFields } from './marketplaceCategory';
+import { facebookMarketplaceListingFields } from './marketplaceListing';
+import { facebookMarketplaceListingsFields } from './marketplaceListings';
 import { facebookPageDetailsFields } from './pageDetails';
 import { facebookPagePhotosFields } from './pagePhotos';
 import { facebookPagePostsFields } from './pagePosts';
@@ -197,6 +200,52 @@ export const facebookDescription: INodeProperties[] = [
 								},
 							},
 						],
+					},
+				},
+			},
+			{
+				name: "Marketplace Category Listings",
+				value: "marketplaceCategory",
+				action: "Get marketplace category listings",
+				description: "Get the Facebook Marketplace listings of a category in a city, such as vehicles, electronics or property rentals ($0.0075 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/marketplace/category",
+					},
+				},
+			},
+			{
+				name: "Marketplace Listing Details",
+				value: "marketplaceListing",
+				action: "Get marketplace listing details",
+				description: "Get a Facebook Marketplace listing by URL or listing ID ($0.0075 per request)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/marketplace/listing",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "listing",
+								},
+							},
+						],
+					},
+				},
+			},
+			{
+				name: "Marketplace Search",
+				value: "marketplaceListings",
+				action: "Get marketplace search",
+				description: "Search Facebook Marketplace listings in a city by keyword ($0.0075 per page)",
+				routing: {
+					request: {
+						method: "GET",
+						url: "/facebook/marketplace/listings",
 					},
 				},
 			},
@@ -475,6 +524,9 @@ export const facebookDescription: INodeProperties[] = [
 	...facebookGroupDetailsFields,
 	...facebookGroupPostsFields,
 	...facebookGroupSearchFields,
+	...facebookMarketplaceCategoryFields,
+	...facebookMarketplaceListingFields,
+	...facebookMarketplaceListingsFields,
 	...facebookPageDetailsFields,
 	...facebookPagePhotosFields,
 	...facebookPagePostsFields,
