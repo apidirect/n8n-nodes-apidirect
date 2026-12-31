@@ -181,16 +181,6 @@ export const twitchDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/twitch/game",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "streams",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -246,16 +236,6 @@ export const twitchDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/twitch/team",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "members",
-								},
-							},
-						],
 					},
 				},
 			},

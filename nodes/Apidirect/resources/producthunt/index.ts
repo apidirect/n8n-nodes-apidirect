@@ -60,16 +60,6 @@ export const producthuntDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/producthunt/category/products",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "posts",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -81,16 +71,6 @@ export const producthuntDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/producthunt/collection",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "products",
-								},
-							},
-						],
 					},
 				},
 			},
@@ -126,16 +106,6 @@ export const producthuntDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/producthunt/discussion",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "comments",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -169,16 +139,6 @@ export const producthuntDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/producthunt/post",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "topics",
-								},
-							},
-						],
 					},
 				},
 			},
@@ -219,7 +179,7 @@ export const producthuntDescription: INodeProperties[] = [
 							{
 								type: "rootProperty",
 								properties: {
-									property: "rating_breakdown",
+									property: "reviews",
 								},
 							},
 						],
@@ -301,16 +261,6 @@ export const producthuntDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/producthunt/user",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "posts",
-								},
-							},
-						],
 					},
 				},
 			},

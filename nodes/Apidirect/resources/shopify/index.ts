@@ -56,6 +56,16 @@ export const shopifyDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/shopify/store/collection/products",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -79,6 +89,16 @@ export const shopifyDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/shopify/store/product/recommendations",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -170,6 +190,16 @@ export const shopifyDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/shopify/store/products",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -181,6 +211,16 @@ export const shopifyDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/shopify/store/search",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
 					},
 				},
 			},

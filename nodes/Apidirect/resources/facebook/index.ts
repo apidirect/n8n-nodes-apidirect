@@ -125,16 +125,6 @@ export const facebookDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/facebook/advertiser/targeting",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "by_location",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -213,6 +203,16 @@ export const facebookDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/facebook/marketplace/category",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "listings",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -246,6 +246,16 @@ export const facebookDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/facebook/marketplace/listings",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "listings",
+								},
+							},
+						],
 					},
 				},
 			},

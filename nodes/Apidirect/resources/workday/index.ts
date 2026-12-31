@@ -66,6 +66,16 @@ export const workdayDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/workday/companies",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "companies",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -78,6 +88,16 @@ export const workdayDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/workday/company/filters",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "facets",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -89,6 +109,16 @@ export const workdayDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/workday/company/jobs",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "jobs",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -135,6 +165,16 @@ export const workdayDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/workday/job/similar",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "jobs",
+								},
+							},
+						],
 					},
 				},
 			},

@@ -123,6 +123,16 @@ export const douyinDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/douyin/trending",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "trends",
+								},
+							},
+						],
+					},
 				},
 			},
 			{

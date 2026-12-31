@@ -88,6 +88,16 @@ export const aliexpressDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/aliexpress/product/reviews",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "reviews",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -122,6 +132,16 @@ export const aliexpressDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/aliexpress/product/shipping",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "shipping_options",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -133,6 +153,16 @@ export const aliexpressDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/aliexpress/product/similar",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
 					},
 				},
 			},

@@ -76,6 +76,16 @@ export const etsyDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/etsy/listing/reviews",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "reviews",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -154,6 +164,16 @@ export const etsyDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/etsy/shop/listings",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "listings",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -165,6 +185,16 @@ export const etsyDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/etsy/shop/reviews",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "reviews",
+								},
+							},
+						],
 					},
 				},
 			},

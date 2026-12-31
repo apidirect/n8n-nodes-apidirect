@@ -52,6 +52,16 @@ export const googleadsDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/googleads/ads",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "ads",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -63,6 +73,16 @@ export const googleadsDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/googleads/autocomplete",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "advertisers",
+								},
+							},
+						],
 					},
 				},
 			},

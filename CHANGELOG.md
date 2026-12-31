@@ -5,6 +5,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.11.1] - 2026-12-31
+
+### Changed
+
+- 51 list operations added in 0.11.0 return one item per row, as every other list operation does (they returned the whole answer as one item): AliExpress (3), Booking.com (2), Douyin (1), eBay (1), Etsy (3), Facebook Marketplace (2), Google Ads Transparency (2), Google Trends (3), Naukri (2), Shopify (4), Similarweb (3), TikTok Shop (5), Walmart (2), Websites (3), Workday (4), YouTube (5) and Zillow (6).
+
+### Fixed
+
+- 29 operations added in 0.10.0 returned one inner list of the answer in place of the answer itself (Crunchbase Company Details returned only the company's facet IDs). They now return the whole answer: Crunchbase Company, Person, Funding Round, Acquisition, IPO, Fund, Event and Hub Details; Quora Question, Answer, Post, Topic and Space Details and User Profile; Google Play App Details and App Data Safety; Indeed Company Details and Salary Estimate; Product Hunt Post, Collection and Discussion Details, User Profile and Category Products; Twitch Game and Team Details; G2 Seller Details; Medium List Details; Snapchat User Highlights; Facebook Advertiser Targeting.
+- Product Hunt Product Reviews returns the reviews (it returned the rating breakdown), and Quora Question Answers returns the answers (it returned the related questions).
+
 ## [0.11.0] - 2026-12-31
 
 ### Added

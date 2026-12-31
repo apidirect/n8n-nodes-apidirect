@@ -102,7 +102,7 @@ Most list operations also support an optional AI sentiment analysis field (`Get 
 ## Usage
 
 - **Pagination**: list operations take a `Page` or `Pages` field instead of cursors. Where the API fetches multiple pages server-side in one call (`Pages`), each page is billed as one request, so `Pages: 3` costs three times the per-page price. See [Pagination](https://apidirect.io/docs/pagination).
-- **Output**: list operations return one item per row. Operations added from 0.11.0 on return the whole answer as one item where it carries more than the list (a second list, totals, or details of the thing you asked about), so nothing is dropped. Add a Split Out node to work on its rows.
+- **Output**: list operations return one item per row, so 20 results become 20 items; what the answer carries beside the list (totals, filters) is left out. Detail operations, and the few answers that hold several lists, return one item.
 - **Pricing**: every operation's description shows its price ($0.001 to $0.0375 per request or page). There are no subscriptions or monthly minimums. See [Pricing](https://apidirect.io/docs/pricing).
 - **Boolean search**: search operations pass your query to each platform's own search engine, so exact phrases, `OR`, exclusions and grouping work where the platform supports them. See [Boolean search](https://apidirect.io/docs/boolean-search).
 - **Dependent IDs**: some Facebook operations need IDs returned by others. For example, `Page Details` returns the `page_id`, `delegate_page_id`, and `reels_page_id` used by the page posts, videos and reels operations, and `Search Locations` returns the `location_id` used to filter post and event searches.

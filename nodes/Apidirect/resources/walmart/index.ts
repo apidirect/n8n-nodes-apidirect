@@ -49,6 +49,16 @@ export const walmartDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/walmart/product/reviews",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "reviews",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -60,6 +70,16 @@ export const walmartDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/walmart/products",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
 					},
 				},
 			},

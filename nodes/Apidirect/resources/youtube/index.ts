@@ -56,6 +56,16 @@ export const youtubeDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/youtube/channel/shorts",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "videos",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -67,6 +77,16 @@ export const youtubeDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/youtube/channel/videos",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "videos",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -80,6 +100,16 @@ export const youtubeDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/youtube/playlist/videos",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "videos",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -91,6 +121,16 @@ export const youtubeDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/youtube/video/related",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "videos",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -191,6 +231,16 @@ export const youtubeDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/youtube/video/transcript",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "segments",
+								},
+							},
+						],
 					},
 				},
 			},

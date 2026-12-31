@@ -48,16 +48,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/crunchbase/acquisition",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "facet_ids",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -113,16 +103,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/crunchbase/company",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "facet_ids",
-								},
-							},
-						],
 					},
 				},
 			},
@@ -202,16 +182,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/crunchbase/event",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "facet_ids",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -268,16 +238,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/crunchbase/fund",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "facet_ids",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -289,16 +249,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/crunchbase/funding-round",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "facet_ids",
-								},
-							},
-						],
 					},
 				},
 			},
@@ -356,16 +306,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/crunchbase/hub",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "categories",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -421,16 +361,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/crunchbase/ipo",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "facet_ids",
-								},
-							},
-						],
 					},
 				},
 			},
@@ -509,16 +439,6 @@ export const crunchbaseDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/crunchbase/person",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "facet_ids",
-								},
-							},
-						],
 					},
 				},
 			},

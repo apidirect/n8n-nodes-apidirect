@@ -118,16 +118,6 @@ export const mediumDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/medium/list",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "articles",
-								},
-							},
-						],
-					},
 				},
 			},
 			{

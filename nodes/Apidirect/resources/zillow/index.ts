@@ -72,6 +72,16 @@ export const zillowDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/zillow/properties/bulk",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "properties",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -83,6 +93,16 @@ export const zillowDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/zillow/property/comps",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "comps",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -142,6 +162,16 @@ export const zillowDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/zillow/properties/by-coordinates",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "properties",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -165,6 +195,16 @@ export const zillowDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/zillow/properties/new",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "properties",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -200,6 +240,16 @@ export const zillowDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/zillow/properties",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "properties",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -211,6 +261,16 @@ export const zillowDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/zillow/properties/by-url",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "properties",
+								},
+							},
+						],
 					},
 				},
 			},

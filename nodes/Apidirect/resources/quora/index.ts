@@ -69,16 +69,6 @@ export const quoraDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/quora/answer",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "links",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -157,16 +147,6 @@ export const quoraDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/quora/post",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "embeds",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -184,7 +164,7 @@ export const quoraDescription: INodeProperties[] = [
 							{
 								type: "rootProperty",
 								properties: {
-									property: "inline_related_questions",
+									property: "answers",
 								},
 							},
 						],
@@ -223,16 +203,6 @@ export const quoraDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/quora/question",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "topics",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -266,16 +236,6 @@ export const quoraDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/quora/space",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "tabs",
-								},
-							},
-						],
 					},
 				},
 			},
@@ -354,16 +314,6 @@ export const quoraDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/quora/topic",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "most_viewed_writers",
-								},
-							},
-						],
 					},
 				},
 			},
@@ -464,16 +414,6 @@ export const quoraDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/quora/user",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "top_writer_years",
-								},
-							},
-						],
 					},
 				},
 			},

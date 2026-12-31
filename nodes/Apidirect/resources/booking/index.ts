@@ -85,6 +85,16 @@ export const bookingDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/booking/hotel/reviews",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "reviews",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -96,6 +106,16 @@ export const bookingDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/booking/hotels",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "hotels",
+								},
+							},
+						],
 					},
 				},
 			},

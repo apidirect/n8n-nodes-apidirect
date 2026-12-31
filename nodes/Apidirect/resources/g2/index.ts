@@ -279,16 +279,6 @@ export const g2Description: INodeProperties[] = [
 						method: "GET",
 						url: "/g2/seller",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "products",
-								},
-							},
-						],
-					},
 				},
 			},
 			{

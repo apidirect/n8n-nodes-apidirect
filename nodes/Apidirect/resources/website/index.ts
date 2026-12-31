@@ -42,6 +42,16 @@ export const websiteDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/website/content/bulk",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "results",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -182,6 +192,16 @@ export const websiteDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/website/ssl-certificates",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "certificates",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -253,6 +273,16 @@ export const websiteDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/website/urls",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "urls",
+								},
+							},
+						],
 					},
 				},
 			},

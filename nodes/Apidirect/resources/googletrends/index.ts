@@ -31,6 +31,16 @@ export const googletrendsDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/googletrends/autocomplete",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "suggestions",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -65,6 +75,16 @@ export const googletrendsDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/googletrends/regions",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "regions",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -76,6 +96,16 @@ export const googletrendsDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/googletrends/interest",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "timeline",
+								},
+							},
+						],
 					},
 				},
 			},

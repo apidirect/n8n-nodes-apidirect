@@ -31,16 +31,6 @@ export const indeedDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/indeed/company",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "jobs",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -162,16 +152,6 @@ export const indeedDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/indeed/salary",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "top_paying_companies",
-								},
-							},
-						],
 					},
 				},
 			},

@@ -75,6 +75,16 @@ export const naukriDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/naukri/company/jobs",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "jobs",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -108,6 +118,16 @@ export const naukriDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/naukri/jobs",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "jobs",
+								},
+							},
+						],
 					},
 				},
 			},

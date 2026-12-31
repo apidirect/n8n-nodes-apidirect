@@ -32,6 +32,16 @@ export const ebayDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/ebay/categories",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "categories",
+								},
+							},
+						],
+					},
 				},
 			},
 			{

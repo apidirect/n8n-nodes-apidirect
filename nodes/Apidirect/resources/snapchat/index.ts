@@ -120,16 +120,6 @@ export const snapchatDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/snapchat/user/highlights",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "curated_highlights",
-								},
-							},
-						],
-					},
 				},
 			},
 			{

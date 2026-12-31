@@ -228,6 +228,16 @@ export const similarwebDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/similarweb/top-apps",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "apps",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -239,6 +249,16 @@ export const similarwebDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/similarweb/top-websites",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "websites",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -299,6 +319,16 @@ export const similarwebDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/similarweb/website/competitors",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "competitors",
+								},
+							},
+						],
 					},
 				},
 			},

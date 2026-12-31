@@ -36,16 +36,6 @@ export const googleplayDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/googleplay/app/data-safety",
 					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "security_practices",
-								},
-							},
-						],
-					},
 				},
 			},
 			{
@@ -57,16 +47,6 @@ export const googleplayDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/googleplay/app",
-					},
-					output: {
-						postReceive: [
-							{
-								type: "rootProperty",
-								properties: {
-									property: "categories",
-								},
-							},
-						],
 					},
 				},
 			},

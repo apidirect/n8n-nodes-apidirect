@@ -60,6 +60,16 @@ export const tiktokshopDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/tiktokshop/products/bulk",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -71,6 +81,16 @@ export const tiktokshopDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/tiktokshop/categories",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "categories",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -162,6 +182,16 @@ export const tiktokshopDescription: INodeProperties[] = [
 						method: "GET",
 						url: "/tiktokshop/product/reviews",
 					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "reviews",
+								},
+							},
+						],
+					},
 				},
 			},
 			{
@@ -173,6 +203,16 @@ export const tiktokshopDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/tiktokshop/products",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
 					},
 				},
 			},
@@ -207,6 +247,16 @@ export const tiktokshopDescription: INodeProperties[] = [
 					request: {
 						method: "GET",
 						url: "/tiktokshop/product/related",
+					},
+					output: {
+						postReceive: [
+							{
+								type: "rootProperty",
+								properties: {
+									property: "products",
+								},
+							},
+						],
 					},
 				},
 			},
